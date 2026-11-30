@@ -20,6 +20,7 @@ CS50x 2022 の学習記録です。
 | 2 | [substitution](pset2-substitution.md) | 2026-11-06 | 約3時間半 |
 | 3 | [Plurality](pset3-plurality.md) | 2026-11-23 | 約1時間 |
 | 3 | [Tideman](pset3-tideman.md) | 2026-11-25 | 約8時間半 |
+| 4 | [volume](pset5-volume.md) | 2026-11-30 | 約2時間 |
 
 ## 環境
 - WSL Ubuntu + VSCode
