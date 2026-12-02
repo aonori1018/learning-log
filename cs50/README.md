@@ -16,12 +16,12 @@ CS50x 2022 の学習記録です。
 | 1 | [Mario](pset1-mario.md) | 2026-10-17 | 約2時間 |
 | 1 | [Credit](pset1-credit.md) | 2026-10-17 | 約4時間 |
 | 2 | [Scrabble](pset2-scrabble.md) | 2026-10-18 | 約1時間 |
-| 2 | [readability](pset2-readability.md) | 2026-11-01 | 約1時間半 |
-| 2 | [substitution](pset2-substitution.md) | 2026-11-06 | 約3時間半 |
+| 2 | [Readability](pset2-readability.md) | 2026-11-01 | 約1時間半 |
+| 2 | [Substitution](pset2-substitution.md) | 2026-11-06 | 約3時間半 |
 | 3 | [Plurality](pset3-plurality.md) | 2026-11-23 | 約1時間 |
 | 3 | [Tideman](pset3-tideman.md) | 2026-11-25 | 約8時間半 |
-| 4 | [volume](pset4-volume.md) | 2026-11-30 | 約2時間 |
-
+| 4 | [Volume](pset4-volume.md) | 2026-11-30 | 約2時間 |
+| 4 | [Filter(more)](pset4-filter(more).md) | 2026-12-02 | 約7時間 |
 ## 環境
 - WSL Ubuntu + VSCode
 - CS50 Library（`get_int` など）
