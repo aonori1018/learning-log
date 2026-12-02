@@ -7,7 +7,7 @@ CS50x 2022 の学習記録です。
 （Academic Honesty のポリシーを守るため。コードは private リポジトリで Git 管理しています）
 
 課題のコードはすべて自分で書き、書き終えたあとのレビューに Claude を使っています。
-各ノートの文章は、Claude とのやりとりをもとに、最後に Claude にまとめてもらったものです（[Claude の使い方](../README.md#claude-の使い方)）。
+各ノートの文章は、「気づき」は自分の言葉で書き、他は Claude とのやりとりをもとに、最後に Claude にまとめてもらったものです（[Claude の使い方](../README.md#claude-の使い方)）。
 
 ## 進捗
 
@@ -22,6 +22,7 @@ CS50x 2022 の学習記録です。
 | 3 | [Tideman](pset3-tideman.md) | 2026-11-25 | 約8時間半 |
 | 4 | [Volume](pset4-volume.md) | 2026-11-30 | 約2時間 |
 | 4 | [Filter(more)](pset4-filter(more).md) | 2026-12-02 | 約7時間 |
+| 4 | [Recover](pset4-recover.md) | 2026-12-02 | 約3時間 |
 ## 環境
 - WSL Ubuntu + VSCode
 - CS50 Library（`get_int` など）
