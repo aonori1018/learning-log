@@ -23,6 +23,8 @@ CS50x 2022 の学習記録です。
 | 4 | [Volume](pset4-volume.md) | 2026-11-30 | 約2時間 |
 | 4 | [Filter(more)](pset4-filter(more).md) | 2026-12-02 | 約7時間 |
 | 4 | [Recover](pset4-recover.md) | 2026-12-02 | 約3時間 |
+| 5 | [Inheritance](pset5-inheritance.md) | 2026-12-04 | 約2時間 |
+
 ## 環境
 - WSL Ubuntu + VSCode
 - CS50 Library（`get_int` など）
