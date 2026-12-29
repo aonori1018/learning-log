@@ -13,7 +13,15 @@
   - コピペした処理を、動きを変えずに少しずつ関数にまとめること（リファクタリング）
   - 1つの大きいファイルを役割ごとに分け、ヘッダーでつなぐこと
   - 境目の値や、0件・1件の場合を入れたユニットテストの書き方と、わざと壊してテストを確かめるやり方
-  - Makefile と GitHub Actions を、自分のツールで使うこと（[Missing Semester 第8回](../missing-semester/lec08-metaprogramming.md)で習った内容）
+  - Makefile と GitHub Actions を、自分のツールで使うこと
+
+## これまでの学習とのつながり
+| 学んだこと | このツールで使ったところ |
+|---|---|
+| [CS50 Speller](../cs50/pset5-speller.md)：C の配列は「=」で代入できない。配列を渡すことは、先頭の番地を渡すこと | 曜日ごとのデータに、時間割と時刻表をポインタで持たせた |
+| [CS50 Filter](../cs50/pset4-filter%28more%29.md)：古い実行ファイルが動き続けていた | 同じ種類のつまずきを、もう一度した（下の 2） |
+| [Missing Semester 第7回](../missing-semester/lec07-debugging-profiling.md)：「止まらない」と「正しい」は別。道具で見つける | AddressSanitizer を付けたテストが、動いて見えていたバグを見つけた（下の 4） |
+| [Missing Semester 第8回](../missing-semester/lec08-metaprogramming.md)：Makefile、ユニットテスト、CI | `make test` と、push のたびに動く CI を自分で書いた |
 
 ## 考え方
 1. 授業の開始 → 駅に着くリミット → 乗る電車 → 家を出る時間 → 起きる時間、の順に逆算すると決めた
